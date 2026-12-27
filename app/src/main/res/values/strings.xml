@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Offline AI Chat</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_models">Models</string>
+    <string name="tab_settings">Settings</string>
+    <string name="offline_ready">Ready for offline chat</string>
+    <string name="load_model_to_begin">Load a model in Models to begin.</string>
+    <string name="message_label">Message</string>
+    <string name="send">Send</string>
+    <string name="message_bubble">%1$s: %2$s</string>
+    <string name="recommended_models">Recommended models</string>
+    <string name="smollm_recommendation">SmolLM2-135M-Instruct GGUF (Q4_K_M or Q8_0, ~100 MB): fastest.</string>
+    <string name="qwen_recommendation">Qwen2.5-0.5B-Instruct GGUF (Q4_K_M, ~350 MB): better quality.</string>
+    <string name="model_size_warning">Models over 1.2 GB are blocked to reduce out-of-memory crashes.</string>
+    <string name="no_model_imported">No model imported</string>
+    <string name="model_loaded_cpu">Model is loaded on CPU.</string>
+    <string name="model_not_loaded">Not loaded</string>
+    <string name="import_gguf">Import GGUF</string>
+    <string name="load_model">Load model</string>
+    <string name="unload_model">Unload model</string>
+    <string name="inference_settings">Inference settings</string>
+    <string name="context_length">Context length (256–4096)</string>
+    <string name="cpu_threads">CPU threads (1–8)</string>
+    <string name="temperature">Temperature</string>
+    <string name="top_k">Top-k</string>
+    <string name="top_p">Top-p</string>
+    <string name="repeat_penalty">Repeat penalty</string>
+    <string name="study_mode">Study mode system prompt</string>
+    <string name="settings_reload_note">Context length and thread changes take effect after reloading the model.</string>
+    <string name="choose_gguf_error">Choose a GGUF model file.</string>
+    <string name="oversize_model_error">Model files larger than 1.2 GB cannot be imported.</string>
+    <string name="read_model_error">Unable to read the selected model.</string>
+    <string name="model_load_error">Model could not be loaded. Check that the GGUF file is compatible and memory is available.</string>
+    <string name="import_model_error">Could not import model.</string>
+    <string name="import_first_error">Import a GGUF model first.</string>
+    <string name="generation_error">Generation failed.</string>
+</resources>
